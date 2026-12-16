@@ -1,0 +1,5 @@
+{
+  "name": "Python API",
+  "description": "FastAPI course catalog with models, routes, and tests.",
+  "environment": "default"
+}
